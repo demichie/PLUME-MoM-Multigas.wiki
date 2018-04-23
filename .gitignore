@@ -1,62 +1,35 @@
-<span>llll</span> Symbol & Definition & Units & Comments\
-\[0.5ex\] $C_{atm}$ & Specific heat capacity of air & $Jkg^{-1}K^{-1}$
-&\
-$C_{k}$ & Specific heat capacity of $k$-th volcanic gas &
-$Jkg^{-1}K^{-1}$ &\
-$C_{lw}$ & Specific heat capacity of liquid wather & $Jkg^{-1}K^{-1}$ &
-$=4187$\
-$C_{s,j}$ & Specific heat capacity of $j$-th solid phase &
-$Jkg^{-1}K^{-1}$ &\
-$C_{vg}$ & Specific heat capacity of volcanic gases & $Jkg^{-1}K^{-1}$
-&\
-$C_{wv}$ & Specific heat capacity of water vapor & $Jkg^{-1}K^{-1}$ &
-4187.0D0\
-$C_{i}$ & Specific heat capacity of ice & $Jkg^{-1}K^{-1}$ & 2108.0D0\
-$g$ & Gravitational acceleration & $ms^{-2}$ & $=9.81$\
-$h_{lw0}$ & Entalpy per unit mass of liquid water at $T_{ref}$ &
-$Jkg^{-1}$ & $=3.337\times10^{-5}$\
-$h_{wv0}$ & Entalpy per unit mass of water vapor at $T_{ref}$ &
-$Jkg^{-1}$ & $=2.501\times10^{6}$\
-$k$ & Volcanic gas index & & Volcanic gases other than vapour water\
-$p$ & Probability of particle loss & $-$ &\
-$r$ & Plume radius & $m$ &\
-$s$ & Distance along the plume axis & $m$ &\
-$T$ & Mixture Temperature & $K$ &\
-$T_{atm}$ & Atmospheric temperature & $K$ &\
-$T_{ref}$ & Reference temperaure & $K$ & $ = 275.15 K$ - Temperature of
-triple point of water\
-$u$ & Horizontal component of plume velocity & $ms^{-1}$ &\
-$U_{atm}$ & Horizontal wind velocity & $ms^{-1}$ &\
-$U_\epsilon$ & Air entrainment velocity & $ms^{-1}$ &\
-$U_{sc}$ & Velocity of the plume cross section & $ms^{-1}$ &
-$=\sqrt{u^2+w^2}$\
-$w$ & Vertical plume velocity & $ms^{-1}$ &\
-$w_{atm}$ & Specific humidity & $kgkg^{-1}$ &\
-$w_{s,j}$ & Particle settling velocity $j$-th solid phase & $ms^{-1}$ &\
-$x$ & Horizontal coordinate & $m$ &\
-$x_{s,j}$ & Mass fraction of $j$-th family particle& $-$ &\
-$x_{wv}$ & Mass fraction of water vapor & $-$ &\
-$x_{k}$ & Mass fraction of $k$-th volcanic gas & $-$ &\
-$x_{lw}$ & Mass fration of liquid water& &\
-$x_{i}$ & Mass fration of ice & &\
-$x_{w}$ & Mass fraction of water & &$=x_{wv}+x_{l}+x_{i}$\
-$y$ & Horizontal coordinate & $m$ &\
-$z$ & Vertical coordinate & $m$ &\
-$\rho_{atm}$ & Density of air & $kg m^{-3}$ &\
-$\rho_{lw}$ & Density of liquid water in the mixture & $kg m^{-3}$ &\
-$\rho_{mix}$ & Density of the mixture & $kg m^{-3}$ & Solid particles
-and gas\
-$\rho_{s,j}$ & Particle density $j$-th solid phase & $kg m^{-3}$ &\
-$\tilde{\rho}_{s,j}$ & Volumetric average density $j$-th solid phase &
-&\
-$\rho_{vg}$ & Density of volcanic gases in the mixture & $kg m^{-3}$ &\
-$\rho_{wv}$ & Density of water vapor & $kg m^{-3}$ &\
-$\rho_{atm}^B$ & Bulk density of air & $kg m^{-3}$ &
-$=x_{atm}\rho_{mix}$\
-$\rho_{wv}^B$ & Water vapour bulk density & $kg m^{-3}$ &
-$=x_{wv}\rho_{mix}$\
-$\rho_{s,j}^B$ & Particle $j$-th solid phase bulk density & $kg m^{-3}$
-& $=\frac{\pi}{6} M_j^{(3)}\tilde{\rho}_{s,j}$\
-$\phi$ & Diameter in Krumbein scale & $-$\
-$\Pi_j^{(i)}$ & Particle distribution $i$-th moment & & For mass
-fraction distribution\
+Mass conservation of the plume
+
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-Multigas/svgs/4eb1d32045133d95c39c59d489fb360c.svg?invert_in_darkmode" align=middle width=402.6891pt height=44.1177pt/></p>
+
+Horizontal momentum conservation
+
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-Multigas/svgs/9594c0c0caed6507ef51ddec41aba5eb.svg?invert_in_darkmode" align=middle width=344.7873pt height=97.655745pt/></p>
+
+Vertical momentum conservation
+
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-Multigas/svgs/cd4a20bc6f9b01d71d3418d7da837d68.svg?invert_in_darkmode" align=middle width=348.5988pt height=93.317895pt/></p>
+
+Energy conservation
+
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-Multigas/svgs/01759cefbc93ea559c2b30ba7bc675ca.svg?invert_in_darkmode" align=middle width=668.04705pt height=98.99835pt/></p>
+
+Total Energy
+
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-Multigas/svgs/07a5b705521b6789288589aacb0420ee.svg?invert_in_darkmode" align=middle width=142.06269pt height=32.950665pt/></p>
+
+Entalpy
+
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-Multigas/svgs/1772d684bec608423a13ccf51951de74.svg?invert_in_darkmode" align=middle width=399.9864pt height=56.429505pt/></p>
+
+Equations for entrained dry air
+
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-Multigas/svgs/266654f342e7aee9c757313796aed6bb.svg?invert_in_darkmode" align=middle width=298.4091pt height=33.769395pt/></p>
+
+Equations for water
+
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-Multigas/svgs/903e7a416d7dfbf4d6d1470344176702.svg?invert_in_darkmode" align=middle width=252.3741pt height=33.769395pt/></p>
+
+Equations for additional volcanic gases
+
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-Multigas/svgs/9aefa8c3b3fdb84deea9ae79a5b03b22.svg?invert_in_darkmode" align=middle width=193.4889pt height=49.13139pt/></p>
